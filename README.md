@@ -19,10 +19,13 @@ The sign-in flow is also a frontend demonstration, not production authentication
 
 ## Architecture
 
+![AgriScope frontend architecture](./docs/architecture.png)
+
 - `src/context/` - application-wide state and provider
-- `src/features/` - independent dashboard, field, and verification modules
+- `src/features/` - authentication, dashboard, field, verification, and notification modules
 - `src/components/` - reusable shared presentation components
 - `src/services/` - mock API and data-access boundary
+- `src/hooks/` - shared Context API hook
 
 UI components consume application context or local module state. Mock asynchronous services separate data access from feature components. Independent modules communicate through shared context.
 
