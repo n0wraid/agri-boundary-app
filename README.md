@@ -29,6 +29,11 @@ The sign-in flow is also a frontend demonstration, not production authentication
 
 UI components consume application context or local module state. Mock asynchronous services separate data access from feature components. Independent modules communicate through shared context.
 
+## Assignment deliverables
+
+- [Technical report (APA 7)](./docs/AgriScope_Technical_Report_APA7.docx)
+- [Architecture diagram](./docs/architecture.png)
+
 ## Run locally
 
 ```bash
